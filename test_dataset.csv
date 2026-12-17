@@ -1,0 +1,12 @@
+
+Date,Region,Category,Units,Sales,Profit,Customer Segment
+2026-01-01,West,Electronics,5,100,20,Consumer
+2026-01-02,East,Furniture,8,200,40,Corporate
+2026-01-03,North,Technology,10,300,60,Consumer
+2026-01-04,South,Electronics,7,150,30,Small Business
+2026-01-05,West,Furniture,9,250,50,Corporate
+2026-01-06,East,Technology,6,180,35,Consumer
+2026-01-07,North,Electronics,4,120,25,Small Business
+2026-01-07,North,Electronics,4,120,25,Small Business
+2026-01-08,South,Furniture,,220,45,Consumer
+2026-01-09,West,Technology,12,10000,2000,Corporate
